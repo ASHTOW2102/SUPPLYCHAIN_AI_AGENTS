@@ -14,6 +14,7 @@ with its own tests.
 | --- | --- |
 
 | [UnsignedPackagePublishAudit](./UnsignedPackagePublishAudit) | Flags published package versions that lack a verifiable signature or attestation, making tampering hard to detect. |
+| [TransitiveDependencyDepthAudit](./TransitiveDependencyDepthAudit) | Flags dependency trees whose transitive depth has grown large enough that no one realistically reviews the full closure. |
 ## Getting started
 
 ```bash
