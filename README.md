@@ -22,6 +22,7 @@ with its own tests.
 | [MaintainerAccountTakeoverRiskAudit](./MaintainerAccountTakeoverRiskAudit) | Flags package maintainer accounts that lack two-factor authentication on a package with wide reach, a prime account-takeover target. |
 | [LicenseComplianceConflictAudit](./LicenseComplianceConflictAudit) | Flags dependencies whose license is incompatible with the project's declared distribution terms. |
 | [CIRunnerSecretExposureAudit](./CIRunnerSecretExposureAudit) | Flags CI pipeline configurations that expose secrets to untrusted contexts, such as pull requests from forks. |
+| [PostInstallScriptRiskAudit](./PostInstallScriptRiskAudit) | Flags dependencies that run arbitrary post-install scripts, a common vector for injecting malicious code during installation. |
 ## Getting started
 
 ```bash
