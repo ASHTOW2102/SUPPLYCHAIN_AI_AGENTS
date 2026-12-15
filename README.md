@@ -16,6 +16,7 @@ with its own tests.
 | [UnsignedPackagePublishAudit](./UnsignedPackagePublishAudit) | Flags published package versions that lack a verifiable signature or attestation, making tampering hard to detect. |
 | [TransitiveDependencyDepthAudit](./TransitiveDependencyDepthAudit) | Flags dependency trees whose transitive depth has grown large enough that no one realistically reviews the full closure. |
 | [StaleSBOMAudit](./StaleSBOMAudit) | Flags software bill-of-materials documents that are older than the last dependency change, meaning they no longer reflect reality. |
+| [BuildProvenanceMissingAudit](./BuildProvenanceMissingAudit) | Flags release artifacts that have no attached build-provenance attestation linking them back to the source commit and build system. |
 ## Getting started
 
 ```bash
