@@ -13,6 +13,7 @@ with its own tests.
 | Agent | Description |
 | --- | --- |
 
+| [UnsignedPackagePublishAudit](./UnsignedPackagePublishAudit) | Flags published package versions that lack a verifiable signature or attestation, making tampering hard to detect. |
 ## Getting started
 
 ```bash
