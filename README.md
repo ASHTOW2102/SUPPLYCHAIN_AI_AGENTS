@@ -19,6 +19,7 @@ with its own tests.
 | [BuildProvenanceMissingAudit](./BuildProvenanceMissingAudit) | Flags release artifacts that have no attached build-provenance attestation linking them back to the source commit and build system. |
 | [TyposquattedPackageNameAudit](./TyposquattedPackageNameAudit) | Flags dependency names that are suspiciously close to a well-known popular package, a common supply-chain attack vector. |
 | [UnpinnedDependencyVersionAudit](./UnpinnedDependencyVersionAudit) | Flags dependencies declared with a loose or floating version constraint, letting an unreviewed new release install silently. |
+| [MaintainerAccountTakeoverRiskAudit](./MaintainerAccountTakeoverRiskAudit) | Flags package maintainer accounts that lack two-factor authentication on a package with wide reach, a prime account-takeover target. |
 ## Getting started
 
 ```bash
