@@ -21,6 +21,7 @@ with its own tests.
 | [UnpinnedDependencyVersionAudit](./UnpinnedDependencyVersionAudit) | Flags dependencies declared with a loose or floating version constraint, letting an unreviewed new release install silently. |
 | [MaintainerAccountTakeoverRiskAudit](./MaintainerAccountTakeoverRiskAudit) | Flags package maintainer accounts that lack two-factor authentication on a package with wide reach, a prime account-takeover target. |
 | [LicenseComplianceConflictAudit](./LicenseComplianceConflictAudit) | Flags dependencies whose license is incompatible with the project's declared distribution terms. |
+| [CIRunnerSecretExposureAudit](./CIRunnerSecretExposureAudit) | Flags CI pipeline configurations that expose secrets to untrusted contexts, such as pull requests from forks. |
 ## Getting started
 
 ```bash
